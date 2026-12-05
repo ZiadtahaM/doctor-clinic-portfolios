@@ -9,6 +9,10 @@ import { FormsModule } from '@angular/forms';
   imports: [CommonModule, FormsModule],
   template: `
     <div class="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100">
+      <!-- Sample notice -->
+      <div class="bg-slate-900 text-slate-100 text-center text-xs sm:text-sm py-2 px-4">
+        Sample portfolio design. The doctor, clinic and testimonials shown are fictional and the booking form does not send anything.
+      </div>
       <!-- Header -->
       <header class="bg-white shadow-lg sticky top-0 z-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
