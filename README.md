@@ -1,35 +1,22 @@
-# doctor-clinic-portfolios
+# Doctor clinic portfolios
 
-**Live demo:** https://ziadtaham.github.io/doctor-clinic-portfolios/
+Four static landing pages for a doctor's practice, plus the Angular starter they were built alongside.
 
+## What is in here
 
-## Visual Preview
+- `doctor2.html`, `doctor3.html`, `doctor4.html`, `doctor5.html` - four versions of the same clinic page, each a single self-contained file.
+- `docs/angular-starter` - the Angular scaffold used while building them.
+- `src/` - the Angular source folder.
 
-<div align="center">
-  <img src="docs/images/preview.png" alt="Doctor & Medical Clinic Portfolio Showcase Interface Preview" width="100%" style="border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.15);" />
-</div>
+## What it does
 
+Each `doctorN.html` is a complete page: header, services, about and contact sections. They open on their own, with no build step.
 
-Doctor and medical clinic portfolio showcase platform built with React.
+## What it is not
 
-## Repository status
+- The doctor on the pages is not a real client; these are layout exercises, and the name and details on them are placeholders.
+- No backend: the contact sections are markup, nothing sends a message.
 
-This repository is part of Ziad Taha's public portfolio. It may represent a product study, an academic deliverable, or a practical engineering exercise. The current source, commit history, and dependency manifests are the source of truth for implementation status.
+## Running it
 
-| Detail | Value |
-|---|---|
-| Primary language | HTML |
-| Repository | https://github.com/ZiadtahaM/doctor-clinic-portfolios |
-| Documentation status | Initial project map added during portfolio quality pass |
-
-## Local development
-
-Inspect the root directory for the project manifest and follow its declared scripts before attempting a build or deployment. Where no manifest is included, preview the source with the smallest appropriate local tool and avoid inferring an unsupported server, database, authentication, payment, or AI integration.
-
-## Engineering and security notes
-
-Never commit credentials, user data, runtime configuration, or production tokens. Treat external input as untrusted, validate it at the applicable boundary, and add automated build/test checks before using the repository as a deployment source. For feature work, document the user journey, loading/error/empty states, and a rollback path.
-
-## Portfolio context
-
-This project sits within a wider portfolio of React/TypeScript interfaces, Node.js/NestJS services, Arabic/English product experiments, and 3D web work. See the [profile repository](https://github.com/ZiadtahaM) for a curated entry point.
+Open any `doctorN.html` directly in a browser.
